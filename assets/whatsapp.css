@@ -1,0 +1,16 @@
+.cz-wa { position: fixed; bottom: 20px; z-index: 99990; font: 15px/1.4 system-ui, sans-serif; }
+.cz-wa-left { left: 20px; }
+.cz-wa-right { right: 20px; }
+.cz-wa-open { display: flex; width: 56px; height: 56px; align-items: center; justify-content: center; border-radius: 50%; background: #128c4b; color: #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, .25); }
+.cz-wa-right .cz-wa-open { margin-left: auto; }
+.cz-wa-open:hover, .cz-wa-open:focus { background: #0e7440; color: #fff; }
+.cz-wa-open:focus-visible, .cz-wa-card :focus-visible { outline: 2px solid #1d4ed8; outline-offset: 2px; }
+.cz-wa-card { box-sizing: border-box; display: flex; flex-direction: column; gap: 10px; width: 300px; max-width: calc(100vw - 40px); max-height: calc(100vh - 110px); overflow: auto; margin: 0 0 12px; padding: 16px; border-radius: 12px; background: #fff; color: #1f2937; box-shadow: 0 6px 28px rgba(0, 0, 0, .22); }
+.cz-wa-card[hidden] { display: none; }
+.cz-wa-card strong { font-size: 16px; }
+.cz-wa-card label { display: block; margin: 0; font-size: 13px; color: #374151; }
+.cz-wa-card input:not([type="checkbox"]), .cz-wa-card textarea { box-sizing: border-box; display: block; width: 100%; margin: 4px 0 0; padding: 8px 10px; border: 1px solid #9ca3af; border-radius: 6px; background: #fff; color: #111827; font: inherit; font-size: 15px; }
+.cz-wa-card .cz-wa-box { display: flex; gap: 8px; align-items: flex-start; }
+.cz-wa-card .cz-wa-trap { position: absolute; left: -9999px; }
+.cz-wa-card button { padding: 10px; border: 0; border-radius: 6px; background: #128c4b; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.cz-wa-card button:hover { background: #0e7440; }
